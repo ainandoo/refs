@@ -6,6 +6,9 @@
 ## Roadmap
 
 - https://roadmap.sh/aspnet-core
+- https://codewithmukesh.com/blog/dotnet-developer-roadmap/
+- https://github.com/moientajik/aspnetcore-developer-roadmap
+- https://medium.com/@mpholoane/the-realistic-net-developer-roadmap-for-absolute-beginners-b497ded13112
 
 ## Learn
 
