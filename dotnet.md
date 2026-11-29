@@ -10,6 +10,9 @@
 - https://github.com/moientajik/aspnetcore-developer-roadmap
 - https://medium.com/@mpholoane/the-realistic-net-developer-roadmap-for-absolute-beginners-b497ded13112
 
+.net 2026 honest roadmap
+- https://www.youtube.com/watch?v=Wn_wVkeGPYs
+
 ## Learn
 
 Online C# editor
