@@ -25,7 +25,11 @@ Dart Tutorial
 - https://www.darttutorial.org/
 - https://www.javatpoint.com/dart-programming
 - https://www.vogella.com/tutorials/Dart/article.html
-	
+
+Dart Tips
+- https://dev.to/schultek/useless-tips-for-dart-you-probably-never-need-part-1-4kg1
+
+
 ## B. Flutter
 
 Flutter quick tutorial
