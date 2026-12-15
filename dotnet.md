@@ -13,7 +13,7 @@
 .net 2026 honest roadmap
 - https://www.youtube.com/watch?v=Wn_wVkeGPYs
 
-## Learn
+## Learn C#
 
 Online C# editor
 - https://microsoftlearning.github.io/c-sharp-minor/
@@ -34,14 +34,17 @@ C# References
 - https://dotnet.microsoft.com/en-us/learn/csharp
 - https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/
 
-.Net Documentation
+### Learn Modern .NET
+
 - https://learn.microsoft.com/en-us/dotnet/
 - https://learn.microsoft.com/en-us/dotnet/fundamentals/
+- https://dotnet.microsoft.com/en-us/learn
 
-Visual Studio
+### Learn Visual Studio
+
 - https://visualstudio.microsoft.com/vs/getting-started/
 
-### .NET Framework
+### Learn .NET Framework
 
 - https://learn.microsoft.com/en-us/dotnet/framework/
 - https://www.tpointtech.com/net-framework
