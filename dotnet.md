@@ -41,6 +41,12 @@ C# References
 Visual Studio
 - https://visualstudio.microsoft.com/vs/getting-started/
 
+### .NET Framework
+
+- https://learn.microsoft.com/en-us/dotnet/framework/
+- https://www.tpointtech.com/net-framework
+- https://www.geeksforgeeks.org/c-sharp/introduction-to-net-framework/
+
 ### ASP.NET Core
 
 Microsoft Learn | ASP.NET Core
